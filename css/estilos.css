@@ -1,0 +1,546 @@
+/* ======================================================
+   CONFIGURACIÓN GENERAL
+   ====================================================== */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f8faf9;
+    color: #26332d;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+}
+
+img {
+    width: 100%;
+    display: block;
+}
+
+.contenedor {
+    width: min(1100px, 90%);
+    margin: 0 auto;
+}
+
+
+/* ======================================================
+   ENCABEZADO
+   ====================================================== */
+
+.encabezado {
+    background-color: #ffffff;
+    border-bottom: 1px solid #e6ebe8;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.encabezado-contenido {
+    min-height: 78px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-icono {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background-color: #2f8f68;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+}
+
+.logo h1 {
+    font-size: 21px;
+    color: #245f48;
+}
+
+.logo p {
+    font-size: 12px;
+    color: #718078;
+}
+
+.navegacion {
+    display: flex;
+    gap: 25px;
+}
+
+.navegacion a {
+    color: #3d4d45;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navegacion a:hover {
+    color: #2f8f68;
+}
+
+
+/* ======================================================
+   HERO
+   ====================================================== */
+
+.hero {
+    background: linear-gradient(135deg, #eaf7f0, #f7fbf8);
+    padding: 90px 0;
+}
+
+.hero-contenido {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+.hero-texto {
+    flex: 1;
+}
+
+.etiqueta {
+    display: inline-block;
+    color: #2f8f68;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.hero h2 {
+    font-size: clamp(38px, 5vw, 62px);
+    line-height: 1.1;
+    margin-bottom: 25px;
+    color: #23362d;
+}
+
+.hero h2 span {
+    color: #2f8f68;
+}
+
+.hero p {
+    max-width: 580px;
+    color: #64736c;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+.hero-imagen {
+    width: 360px;
+    height: 360px;
+    border-radius: 50%;
+    background-color: #d5eee1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.huella-grande {
+    font-size: 150px;
+}
+
+
+/* ======================================================
+   BOTONES
+   ====================================================== */
+
+.boton {
+    display: inline-block;
+    background-color: #2f8f68;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 13px 25px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.boton:hover {
+    background-color: #247452;
+    transform: translateY(-2px);
+}
+
+.boton-secundario {
+    display: inline-block;
+    color: #2f8f68;
+    border: 1px solid #2f8f68;
+    border-radius: 7px;
+    padding: 9px 15px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.boton-secundario:hover {
+    background-color: #2f8f68;
+    color: #ffffff;
+}
+
+
+/* ======================================================
+   SECCIONES
+   ====================================================== */
+
+.seccion {
+    padding: 85px 0;
+}
+
+.titulo-seccion {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 50px;
+}
+
+.titulo-seccion h2 {
+    font-size: 38px;
+    line-height: 1.2;
+    margin-bottom: 15px;
+    color: #26382f;
+}
+
+.titulo-seccion p {
+    color: #718078;
+}
+
+
+/* ======================================================
+   CATÁLOGO
+   ====================================================== */
+
+.mascotas {
+    background-color: #ffffff;
+}
+
+.catalogo {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.tarjeta-mascota {
+    background-color: #ffffff;
+    border: 1px solid #e6ebe8;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(35, 54, 45, 0.07);
+    transition: 0.3s;
+}
+
+.tarjeta-mascota:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 30px rgba(35, 54, 45, 0.12);
+}
+
+.imagen-mascota {
+    height: 230px;
+    background-color: #eaf1ed;
+    overflow: hidden;
+}
+
+.imagen-mascota img {
+    height: 100%;
+    object-fit: cover;
+}
+
+.contenido-mascota {
+    padding: 22px;
+}
+
+.tipo-mascota {
+    color: #2f8f68;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.contenido-mascota h3 {
+    font-size: 25px;
+    margin: 5px 0 12px;
+    color: #26382f;
+}
+
+.datos-mascota {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin-bottom: 15px;
+    font-size: 13px;
+    color: #68766f;
+}
+
+.contenido-mascota > p {
+    color: #718078;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+
+/* ======================================================
+   REQUISITOS
+   ====================================================== */
+
+.requisitos {
+    background-color: #edf7f1;
+}
+
+.requisitos-contenido {
+    max-width: 850px;
+}
+
+.lista-requisitos {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.requisito {
+    background-color: #ffffff;
+    border-radius: 10px;
+    padding: 18px 22px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    box-shadow: 0 5px 18px rgba(35, 54, 45, 0.05);
+}
+
+.numero {
+    min-width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background-color: #2f8f68;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.requisito p {
+    color: #596961;
+}
+
+
+/* ======================================================
+   CONTACTO
+   ====================================================== */
+
+.contacto {
+    background-color: #ffffff;
+}
+
+.contacto-contenido {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+    align-items: start;
+}
+
+.contacto-info h2 {
+    font-size: 42px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    color: #26382f;
+}
+
+.contacto-info > p {
+    color: #68766f;
+    margin-bottom: 30px;
+}
+
+.datos-contacto {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.datos-contacto p {
+    color: #68766f;
+}
+
+.datos-contacto strong {
+    color: #26382f;
+}
+
+
+/* ======================================================
+   FORMULARIO
+   ====================================================== */
+
+.formulario-contenedor {
+    background-color: #f5f9f7;
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid #e2ebe6;
+}
+
+.formulario-contenedor h3 {
+    font-size: 25px;
+    margin-bottom: 25px;
+    color: #26382f;
+}
+
+.campo {
+    margin-bottom: 18px;
+}
+
+.campo label {
+    display: block;
+    margin-bottom: 7px;
+    color: #43534b;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+    width: 100%;
+    border: 1px solid #d5dfda;
+    border-radius: 7px;
+    padding: 12px;
+    background-color: #ffffff;
+    color: #26332d;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+}
+
+.campo input:focus,
+.campo select:focus,
+.campo textarea:focus {
+    border-color: #2f8f68;
+}
+
+.campo textarea {
+    resize: vertical;
+}
+
+
+/* ======================================================
+   PIE DE PÁGINA
+   ====================================================== */
+
+.pie {
+    background-color: #23362d;
+    color: #dce8e2;
+    padding: 30px 0;
+}
+
+.pie .contenedor {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.pie p {
+    font-size: 13px;
+}
+
+
+/* ======================================================
+   DISEÑO RESPONSIVO
+   ====================================================== */
+
+@media (max-width: 950px) {
+
+    .catalogo {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero-contenido {
+        gap: 35px;
+    }
+
+    .hero-imagen {
+        width: 280px;
+        height: 280px;
+    }
+
+    .huella-grande {
+        font-size: 110px;
+    }
+}
+
+
+@media (max-width: 700px) {
+
+    .encabezado-contenido {
+        flex-direction: column;
+        padding: 15px 0;
+    }
+
+    .navegacion {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        padding: 60px 0;
+    }
+
+    .hero-contenido {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-imagen {
+        width: 230px;
+        height: 230px;
+    }
+
+    .huella-grande {
+        font-size: 90px;
+    }
+
+    .catalogo {
+        grid-template-columns: 1fr;
+    }
+
+    .contacto-contenido {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .titulo-seccion h2 {
+        font-size: 30px;
+    }
+
+    .contacto-info {
+        text-align: center;
+    }
+
+    .pie .contenedor {
+        flex-direction: column;
+        text-align: center;
+    }
+}
